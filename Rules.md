@@ -1,7 +1,7 @@
 * Github
 
 ```
-https://github.com/gutenye/gutbackup/tags      v([-.\d]+).tar.gz
+https://github.com/<username>/<project>/tags      v([-.\d]+).tar.gz
 ```
 
 https://github.com/seblu/archversion/blob/master/misc/packages.conf.example2
